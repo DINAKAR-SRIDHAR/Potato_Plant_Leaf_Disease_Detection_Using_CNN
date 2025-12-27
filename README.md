@@ -1,2 +1,1 @@
-# Potato_Plant_Leaf_Disease_Detection_Using_CNN
-Potato Plant Leaf Disease Detection Using CNN
+# Image-Based-Potato-leaf-Disease-Detection-using-Deep-Convolutional-Neural-Networks
